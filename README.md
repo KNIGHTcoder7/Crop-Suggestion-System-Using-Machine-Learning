@@ -1,9 +1,26 @@
-# Crop-Recommendation-Using-ML
-Run all from jupyter Notebook
+# 🌾 Crop Suggestion System using Machine Learning
 
-Note: Pandas=1.5.2
+A machine learning-based Flask web application that recommends the most suitable crop for cultivation based on soil and environmental conditions.
 
-# To Run the project 
-use Python app.py
-Install all the dependencies before running the project.
+## 📌 Features
+- Predicts the best crop based on user-input parameters:
+  - Nitrogen, Phosphorus, Potassium content
+  - Temperature
+  - Humidity
+  - pH
+  - Rainfall
+- User-friendly web interface built with Flask
+- Trained ML model using scikit-learn
 
+## 🛠️ Tech Stack
+- **Frontend:** HTML, CSS, Bootstrap
+- **Backend:** Python, Flask
+- **ML Libraries:** scikit-learn, pandas, numpy
+- **Other:** pickle for model saving
+
+## 🚀 Installation & Setup
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/KNIGHTcoder7/Crop-Suggestion-System-Using-Machine-Learning.git
+cd Crop-Suggestion-System-Using-Machine-Learning
